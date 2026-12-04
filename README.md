@@ -23,8 +23,8 @@
 
 <table>
   <td>    
-    <img src="assets/04-dice.png" alt="체크메이트" width="450">
-    <img src="assets/03-battle.png" alt="체크메이트" width="450">
+    <img src="assets/04-dice.png" alt="체크메이트" width="360">
+    <img src="assets/03-battle.png" alt="체크메이트" width="360">
   </td>
 </table>
 
