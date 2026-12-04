@@ -19,6 +19,16 @@
 
 <p align="center"><img src="assets/표지_전장.png" alt="표지" width="1080"></p>
 
+## 게임 화면
+
+<table>
+  <td>    
+    <img src="assets/04-dice.png" alt="체크메이트" width="450">
+    <img src="assets/03-battle.png" alt="체크메이트" width="450">
+  </td>
+</table>
+
+
 ## 핵심 규칙 한눈에 보기
 
 ### 1. 공격력과 체력
