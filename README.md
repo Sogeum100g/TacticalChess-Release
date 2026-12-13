@@ -11,11 +11,9 @@
 - 대국 전 장비 배치
 - 상대에게 보이지 않는 능력치
 
-공격의 결과가 상대 기물의 체력에 따라 결과가 달라집니다.
-
 **[웹에서 플레이하기](https://tacticalchess.duckdns.org/)**
 
-**[TacticalChess.apk](https://github.com/Sogeum100g/TacticalChess-Release/releases/download/1.0.0%2B3/TacticalChess.apk)**
+**[TacticalChess.apk](https://github.com/Sogeum100g/TacticalChess-Release/releases/download/1.0.0%2B5/TacticalChess.apk)**
 
 <p align="center"><img src="assets/표지_전장.png" alt="표지" width="1080"></p>
 
