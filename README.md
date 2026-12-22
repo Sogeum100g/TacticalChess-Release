@@ -15,7 +15,7 @@
 
 **[웹에서 플레이하기](https://tacticalchess.duckdns.org/)**
 
-**[TacticalChess.apk](https://github.com/Sogeum100g/TacticalChess-Release/releases/download/1.0.0%2B6/TacticalChess.apk)**
+**[플레이스토어](https://play.google.com/store/apps/details?id=com.tacticalchess.app&hl=ko)**
 
 <p align="center"><img src="assets/표지_전장.png" alt="표지" width="1080"></p>
 
