@@ -15,7 +15,7 @@ The basic rules are the same as chess, with these additions:
 
 **[Play in your browser](https://tacticalchess.duckdns.org/)**
 
-**[TacticalChess.apk](https://github.com/Sogeum100g/TacticalChess-Release/releases/download/1.0.0%2B5/TacticalChess.apk)**
+**[Google Play](https://play.google.com/store/apps/details?id=com.tacticalchess.app&hl=en)**
 
 <p align="center"><img src="assets/en/cover.png" alt="Cover" width="1080"></p>
 
